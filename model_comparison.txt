@@ -1,0 +1,12 @@
+=== Model Performance Comparison ===
+
+                        Accuracy  Precision    Recall  F1 Score
+Logistic Regression     0.766667   0.600000  0.083333  0.146341
+Random Forest           0.726667   0.413793  0.333333  0.369231
+Decision Tree           0.713333   0.400000  0.388889  0.394366
+K-Nearest Neighbors     0.766667   0.520000  0.361111  0.426230
+Support Vector Machine  0.780000   0.800000  0.111111  0.195122
+
+Best Model Selected: K-Nearest Neighbors
+Accuracy: 0.7667
+F1 Score: 0.4262
